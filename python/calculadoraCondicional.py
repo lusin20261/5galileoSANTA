@@ -56,6 +56,8 @@ while True:
         num1 = int(num1)
         num2 = input("Ingresa tu doceavo número favorito: ")
         num2 = int(num2)
+        print("El resultado de tu radicación es:",num1**(1/num2))
+
     elif opcion == "7":
         print("¡Muchas gracias por usar mi primera calculadora condicional!")
         break 
