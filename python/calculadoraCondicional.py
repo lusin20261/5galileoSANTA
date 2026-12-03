@@ -30,7 +30,7 @@ while True:
         num2 = int(num2)
         print("El resultado de tu resta es:",num1-num2)
 
-    if opcion == "3":
+    elif opcion == "3":
         num1 = input("Ingresa tu quinto número favorito: ")
         num1 = int(num1)
         num2 = input("INgresa tu sexto número favorito: ")
@@ -44,7 +44,7 @@ while True:
         num2 = int(num2)
         print("El resultado de tu división es:",num1/num2)
 
-    if opcion == "5":
+    elif opcion == "5":
         num1 = input("Ingresa tu noveno número favorito: ")
         num1 = int(num1)
         num2 = input("Ingresa tu decimo número favorito: ")
